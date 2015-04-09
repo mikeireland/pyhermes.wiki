@@ -4,7 +4,8 @@ The documentation for PyHERMES is located in the doc directory of the main repos
 
 ## TODO list
 
-* Automatically create directories like *ccd_1* in the reduction directory.
+* Add MFFLX (benchmark stars etc) analysis capabilities.
+* Make the wavelength solution more robust for large shifts from the calibration file epoch to the observing epoch.
 * Have an option not to re-process already processed fields
 * Loop to look for new files for auto-analysis (like KOALA realtime stuff).
 * Darks are not taken into account. It would be good to use darks.
